@@ -23,4 +23,5 @@ ZMK_COMBO(bsdl,  &bsdl,        RM2 RM3,     DEF NAV SYM UKR, COMBO_TERM_FAST, CO
 ZMK_COMBO(mous,  &smart_mouse, LT1 LM1,     DEF NAV SYM UKR, COMBO_TERM_FAST, COMBO_IDLE_FAST)
 
 /* Vertical combos - right hand */
-ZMK_COMBO(uke,   &ukr_eng,     RT1 RM1,     DEF NAV SYM UKR, COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(ukr,   &to_ukr,      RT1 RM1,     DEF,             COMBO_TERM_FAST, COMBO_IDLE_FAST)
+ZMK_COMBO(eng,   &to_eng,      RT1 RM1,     UKR,             COMBO_TERM_FAST, COMBO_IDLE_FAST)

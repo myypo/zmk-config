@@ -197,12 +197,12 @@ ZMK_TRI_STATE(smart_mouse,
 #define CYR_CHE      &kp UK_CYRILLIC_CHE
 #define CYR_YI       &kp UK_CYRILLIC_YI
 
-ZMK_MACRO(ukr_eng, 
-    bindings = 
-        <&macro_press &tog UKR &kp LALT>,
-        <&macro_tap &kp RALT>,
-        <&macro_pause_for_release>,
-        <&macro_release &tog UKR &kp LALT>;
+// The host maps F18 to its English layout and F19 to its Ukrainian one.
+ZMK_MACRO(to_ukr,
+    bindings = <&macro_tap &to UKR &kp F19>;
+)
+ZMK_MACRO(to_eng,
+    bindings = <&macro_tap &to DEF &kp F18>;
 )
 SIMPLE_MORPH(comma_sha, SFT, &kp UK_COMMA, &kp UK_CYRILLIC_SHA)
 SIMPLE_MORPH(dot_shcha, SFT, &kp UK_PERIOD, &kp UK_CYRILLIC_SHCHA)
